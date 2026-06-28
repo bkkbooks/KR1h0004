@@ -1,0 +1,465 @@
+canonical_identifier: bkk:krp/KR1h0004/v1
+canonical_location: https://kanripo.org/bkk/KR1h0004/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 論語
+  identifiers:
+    krp: KR1h0004
+  tags:
+    kr-categories: KR1h
+    tls-internal:
+    - core
+    - swl
+    - tr-en
+    - tr-la
+    - tr-fr
+    - tr-ru
+    - tr-zh
+    - tr-de
+    tls-dates:
+    - dat08110
+    - dat08100
+  source:
+    repository: tls-texts
+    path: data/tls/KR1h0004.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR1h0004_001.yaml, hash: 'sha256:52656353a0effca47e54d27bff67af15258fcb87585317d86a8a887fc2a8a26a'}
+  - {seq: 2, filename: KR1h0004_002.yaml, hash: 'sha256:c7acab02a931fc6b6612bcd8413106aa94d796cc2b8b493ab0c00b1b07c851f9'}
+  - {seq: 3, filename: KR1h0004_003.yaml, hash: 'sha256:b77b36c4dfd530320bf50689bf7791353cb59ca2ab6131a64e4fb7973e5f0247'}
+  - {seq: 4, filename: KR1h0004_004.yaml, hash: 'sha256:6d4feb72cf2d96fc54b16a43847bed9ec43fd5e7f67f6d669db4fb802b7193d0'}
+  - {seq: 5, filename: KR1h0004_005.yaml, hash: 'sha256:34cbaa1a41236510413fd8bcdbed008b0b782455ee1fefc05354430226f297cc'}
+  - {seq: 6, filename: KR1h0004_006.yaml, hash: 'sha256:d1149659b1192c3db28354a3543bdb379186aad8f2e7491823299638c3645aa4'}
+  - {seq: 7, filename: KR1h0004_007.yaml, hash: 'sha256:6210b16e9ef738ebe27d134757aac76aa6d33356d4c16c17c90dfe7e55491d21'}
+  - {seq: 8, filename: KR1h0004_008.yaml, hash: 'sha256:338ab36cdd399ebbca2ad80119c3388e8a4c5e71d36d8feabd6fc8e08518d847'}
+  - {seq: 9, filename: KR1h0004_009.yaml, hash: 'sha256:02dc185bab487fbafecf8a453f3f51d072cf6e2a1b6d980f344521ece38cfacd'}
+  - {seq: 10, filename: KR1h0004_010.yaml, hash: 'sha256:4819789d5fddff0a3969940441012768e0935c323ff891788d508f5addea9e2d'}
+  - {seq: 11, filename: KR1h0004_011.yaml, hash: 'sha256:0b11e3cd7925684a357b1380b302fa2a377add22c3282cb8319a079fb681448a'}
+  - {seq: 12, filename: KR1h0004_012.yaml, hash: 'sha256:e59e83c0adece405e8d7c13d22c865f90c507c600ce019b6343be71b9de1c92f'}
+  - {seq: 13, filename: KR1h0004_013.yaml, hash: 'sha256:4175b89f7d043540100bb139507470dfd1a130fca6bdea7200a659f900dc597e'}
+  - {seq: 14, filename: KR1h0004_014.yaml, hash: 'sha256:0206be2ff5019185a69f1832f0aa705938ddc58571bc2dbb57a447be33881a33'}
+  - {seq: 15, filename: KR1h0004_015.yaml, hash: 'sha256:4ee9d30b5fe93ae935088f9ca55c4f9efba54ae4e69f213d41bb2d7e6b0d460c'}
+  - {seq: 16, filename: KR1h0004_016.yaml, hash: 'sha256:6d1af24f3736aa18824d90e99ec3e2e6976dbb8802abd0936826c7a063b7950e'}
+  - {seq: 17, filename: KR1h0004_017.yaml, hash: 'sha256:69749e05190a25605b3ee4fa76b5fb555dc42b4e2daf8e788308fbdcbf24baf8'}
+  - {seq: 18, filename: KR1h0004_018.yaml, hash: 'sha256:91b96a9cffbf3eb8f2d8136553c58f7a06612f9ee043151bad5ee84886992d59'}
+  - {seq: 19, filename: KR1h0004_019.yaml, hash: 'sha256:c1d9ed27efc9e30ed7dc50cae5a9cd76a861edf6264d96bc39cf4b54569d26b5'}
+  - {seq: 20, filename: KR1h0004_020.yaml, hash: 'sha256:1cad47798acc317898072276378de1a5cc044267b4158c587e2d053a02c59468'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR1h0004_001.markers.yaml, hash: 'sha256:b881845ec5ea21b904ad91bb59c2c271b77eb7e0f76521d18f1fefd3321dd2b8'}
+  - {seq: 2, role: markers, filename: assets/KR1h0004_002.markers.yaml, hash: 'sha256:5489a465b654129405023039bea10f4a7661619fc4412b47d14d4c5bc5c79d56'}
+  - {seq: 3, role: markers, filename: assets/KR1h0004_003.markers.yaml, hash: 'sha256:b1f300ff1bfdf2548db470998485acbd2775c3fb1cfe4325032c5ec776c4384d'}
+  - {seq: 5, role: markers, filename: assets/KR1h0004_005.markers.yaml, hash: 'sha256:f87716e12f828682e9b395601eedb4b7fc9f33507772e270823534be3cfa5722'}
+  - {seq: 6, role: markers, filename: assets/KR1h0004_006.markers.yaml, hash: 'sha256:7e52a908fec35f0b9ae746d37e8b0e6bb6a3591ffd5ddfe43efcf060471224db'}
+  - {seq: 7, role: markers, filename: assets/KR1h0004_007.markers.yaml, hash: 'sha256:f7219e3902183df8aa15ebea266d3235877f2bb24d5d8253d1a2231246832af4'}
+  - {seq: 8, role: markers, filename: assets/KR1h0004_008.markers.yaml, hash: 'sha256:addf6fafc63a455ab590a1f65df04e53c95fbd0edefeaa387cc8025b95178aae'}
+  - {seq: 9, role: markers, filename: assets/KR1h0004_009.markers.yaml, hash: 'sha256:8aa4f6e2b3541c304d95730aa58d82d00827172f91a4da40a45965326603d55a'}
+  - {seq: 10, role: markers, filename: assets/KR1h0004_010.markers.yaml, hash: 'sha256:727724086795295eaf01be9b8d9909641217b81032e2aa589372b9becbed73ed'}
+  - {seq: 11, role: markers, filename: assets/KR1h0004_011.markers.yaml, hash: 'sha256:8726e99f2b2359a05da7fe49a6c8dd0a3768e70061c7a7600a659a68751d8e07'}
+  - {seq: 12, role: markers, filename: assets/KR1h0004_012.markers.yaml, hash: 'sha256:f7c84a32f5389d54320bd53d56a060066ecb0385e6643db0d3153e0d4bc8c460'}
+  - {seq: 13, role: markers, filename: assets/KR1h0004_013.markers.yaml, hash: 'sha256:bb3b2773b012d5b1e6d34ddc15fd2e6a2a82338cb3f6c3d632d8c80d14b0a1b1'}
+  - {seq: 14, role: markers, filename: assets/KR1h0004_014.markers.yaml, hash: 'sha256:e186543b8e067019126b69df3a864f4af3d866dfe1ecd83d6a4356628e0d7441'}
+  - {seq: 15, role: markers, filename: assets/KR1h0004_015.markers.yaml, hash: 'sha256:8b0e1420fa3db713e20737ad3fd8f7ba80dbb7b759558b5cb2c1ae50e915d54c'}
+  - {seq: 16, role: markers, filename: assets/KR1h0004_016.markers.yaml, hash: 'sha256:aea533e60c10960d3e4d7ea55e89e996dbccdb5a1fbab3147a8a51fa9ce84c2c'}
+  - {seq: 17, role: markers, filename: assets/KR1h0004_017.markers.yaml, hash: 'sha256:70e6613cdb63930e6b963d88dce5121f762a60acfa5351e20b1c27a28c161861'}
+  - {seq: 18, role: markers, filename: assets/KR1h0004_018.markers.yaml, hash: 'sha256:8201e8acee75254edc7ee2511e4fad52e565ceba3b47485a47581416d5b390dd'}
+  - {seq: 19, role: markers, filename: assets/KR1h0004_019.markers.yaml, hash: 'sha256:c12bc4738a36c163444c2bd43eef083c581bd9bc71624d2681aa020cb8a64f22'}
+  - {seq: 20, role: markers, filename: assets/KR1h0004_020.markers.yaml, hash: 'sha256:9b5248c5a5dd13b726ee45f1705f2935856e84784305e530a372d7730bbcf201'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR1h0004_tls_001-1a.3-h
+    span:
+    - body
+    - 0
+    - 500
+  label: 學而篇第一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR1h0004_tls_001-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 學而篇第一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR1h0004_tls_002-1a.3-h
+    span:
+    - body
+    - 0
+    - 584
+  label: 為政篇第二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR1h0004_tls_002-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 為政篇第二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR1h0004_tls_003-1a.3-h
+    span:
+    - body
+    - 0
+    - 694
+  label: 八佾篇第三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR1h0004_tls_003-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 八佾篇第三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR1h0004_tls_004-1a.3-h
+    span:
+    - body
+    - 0
+    - 510
+  label: 里仁篇第四
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR1h0004_tls_004-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 里仁篇第四
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR1h0004_tls_005-1a.3-h
+    span:
+    - body
+    - 0
+    - 875
+  label: 公冶長篇第五
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR1h0004_tls_005-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 公冶長篇第五
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR1h0004_tls_006-1a.3-h
+    span:
+    - body
+    - 0
+    - 821
+  label: 雍也篇第六
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR1h0004_tls_006-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 雍也篇第六
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR1h0004_tls_007-1a.3-h
+    span:
+    - body
+    - 0
+    - 879
+  label: 述而篇第七
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR1h0004_tls_007-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 述而篇第七
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR1h0004_tls_008-1a.3-h
+    span:
+    - body
+    - 0
+    - 620
+  label: 泰伯篇第八
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR1h0004_tls_008-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 泰伯篇第八
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR1h0004_tls_009-1a.3-h
+    span:
+    - body
+    - 0
+    - 811
+  label: 子罕篇第九
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR1h0004_tls_009-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 子罕篇第九
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR1h0004_tls_010-1a.3-h
+    span:
+    - body
+    - 0
+    - 647
+  label: 鄉黨篇第十
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR1h0004_tls_010-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 鄉黨篇第十
+  type: section
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR1h0004_tls_011-1a.3-h
+    span:
+    - body
+    - 0
+    - 1060
+  label: 先進篇第十一
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR1h0004_tls_011-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 先進篇第十一
+  type: section
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR1h0004_tls_012-1a.3-h
+    span:
+    - body
+    - 0
+    - 998
+  label: 顏淵篇第十二
+  type: section
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR1h0004_tls_012-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 顏淵篇第十二
+  type: section
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR1h0004_tls_013-1a.3-h
+    span:
+    - body
+    - 0
+    - 1040
+  label: 子路篇第十三
+  type: section
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR1h0004_tls_013-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 子路篇第十三
+  type: section
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR1h0004_tls_014-1a.3-h
+    span:
+    - body
+    - 0
+    - 1346
+  label: 憲問篇第十四
+  type: section
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR1h0004_tls_014-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 憲問篇第十四
+  type: section
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR1h0004_tls_015-1a.3-h
+    span:
+    - body
+    - 0
+    - 911
+  label: 衛靈公篇第十五
+  type: section
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR1h0004_tls_015-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 衛靈公篇第十五
+  type: section
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR1h0004_tls_016-1a.3-h
+    span:
+    - body
+    - 0
+    - 869
+  label: 季氏篇第十六
+  type: section
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR1h0004_tls_016-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 季氏篇第十六
+  type: section
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR1h0004_tls_017-1a.3-h
+    span:
+    - body
+    - 0
+    - 1026
+  label: 陽貨篇第十七
+  type: section
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR1h0004_tls_017-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 陽貨篇第十七
+  type: section
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR1h0004_tls_018-1a.3-h
+    span:
+    - body
+    - 0
+    - 624
+  label: 微子篇第十八
+  type: section
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR1h0004_tls_018-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 微子篇第十八
+  type: section
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR1h0004_tls_019-1a.3-h
+    span:
+    - body
+    - 0
+    - 848
+  label: 子張篇第十九
+  type: section
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR1h0004_tls_019-1a.3-h
+    span:
+    - body
+    - 0
+    - 0
+  label: 子張篇第十九
+  type: section
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR1h0004_tls_020-1a.3-h
+    span:
+    - body
+    - 0
+    - 376
+  label: 堯曰篇第二十
+  type: section
+  level: 1
+hash: sha256:a03a8541bc5f660756b981cdebef0495d430f847f7fb7a7c46c3a79684f7b458
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
